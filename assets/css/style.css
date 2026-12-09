@@ -1,0 +1,1633 @@
+/* ========================================
+   1. RESET & GLOBAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fc;
+    color: #26364a;
+}
+
+
+/* ========================================
+   2. HALAMAN LOGIN
+======================================== */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: #f3f8ff;
+}
+
+.login-container {
+    width: 850px;
+    max-width: 100%;
+    display: flex;
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px #dce6f2;
+}
+
+/* Informasi Login */
+
+.login-info {
+    width: 45%;
+    padding: 55px 35px;
+    background: #4776a8;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-info h1 {
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+
+.login-info h1 span {
+    color: #a9c9ed;
+}
+
+.login-info h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.login-info p {
+    line-height: 1.8;
+    color: #eaf2fc;
+}
+
+/* Form Login */
+
+.login-form {
+    width: 55%;
+    padding: 55px 45px;
+}
+
+.login-form h2 {
+    color: #34445a;
+    margin-bottom: 10px;
+}
+
+.login-form > p {
+    color: #718096;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #34445a;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce6f2;
+    border-radius: 9px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #4776a8;
+}
+
+/* Password */
+
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 95px;
+}
+
+.password-wrapper button {
+    position: absolute;
+    right: 10px;
+    border: none;
+    background: transparent;
+    color: #4776a8;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* Tombol Login */
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #4776a8;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background: #365f8c;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #4776a8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   3. LAYOUT DASHBOARD
+======================================== */
+
+.auth-body {
+    background: #f3f7fc;
+    color: #263b55;
+}
+
+.auth-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.auth-main {
+    flex: 1;
+    min-width: 0;
+    padding: 25px 30px;
+}
+
+
+/* =================================
+   PERBAIKAN CONTENT DASHBOARD
+================================= */
+
+.auth-main .content-card {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    border: 1px solid #e5edf5;
+    box-shadow: 0 3px 12px rgba(40, 70, 110, 0.05);
+}
+
+.auth-main .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.auth-main .section-header h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #294765;
+}
+
+.auth-main .section-header a {
+    color: #397bb8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-main .section-header a:hover {
+    text-decoration: underline;
+}
+
+/* Daftar kursus */
+
+.auth-main .course-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-main .course-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 18px;
+    background: #f5f9fe;
+    border: 1px solid #e5edf7;
+    border-radius: 10px;
+}
+
+.auth-main .course-item h4 {
+    margin: 0 0 6px;
+    color: #294765;
+    font-size: 15px;
+}
+
+.auth-main .course-item p {
+    margin: 0;
+    color: #8292a5;
+    font-size: 13px;
+}
+
+/* Status */
+
+.auth-main .status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.auth-main .active-status {
+    background: #e3f5eb;
+    color: #25804c;
+}
+
+.auth-main .pending-status {
+    background: #fff2d9;
+    color: #a66b13;
+}
+
+.auth-main .inactive-status {
+    background: #fce8e8;
+    color: #bd4545;
+}
+
+/* Tabel dashboard */
+
+.auth-main .content-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.auth-main .content-card table thead {
+    background: #edf4fc;
+}
+
+.auth-main .content-card table th {
+    padding: 14px 16px;
+    text-align: left;
+    color: #385875;
+    font-weight: 600;
+    border-bottom: 1px solid #dce7f2;
+}
+
+.auth-main .content-card table td {
+    padding: 14px 16px;
+    color: #5c6f82;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.auth-main .content-card table tbody tr:hover {
+    background: #f7faff;
+}
+
+/* Tampilan layar kecil */
+
+@media (max-width: 700px) {
+    .auth-main .content-card {
+        padding: 18px;
+        overflow-x: auto;
+    }
+
+    .auth-main .content-card table {
+        min-width: 550px;
+    }
+
+    .auth-main .course-item {
+        align-items: flex-start;
+    }
+
+    .auth-main .section-header {
+        align-items: flex-start;
+    }
+}
+
+
+
+/* ========================================
+   4. SIDEBAR
+======================================== */
+
+.sidebar {
+    flex: 0 0 245px;
+    width: 245px;
+    background: white;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #e5edf6;
+}
+
+.sidebar h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+/* Brand Sidebar */
+
+.sidebar-brand {
+    padding: 5px 12px 28px;
+}
+
+.sidebar-brand h2 {
+    color: #4776a8;
+    margin: 0;
+}
+
+.sidebar-brand h2 span {
+    color: #86add8;
+}
+
+.sidebar-brand p {
+    font-size: 11px;
+    color: #91a2b7;
+    margin-top: 6px;
+}
+
+/* Menu Sidebar */
+
+.menu-title {
+    font-size: 10px;
+    font-weight: bold;
+    color: #9aabba;
+    margin: 20px 12px 10px;
+    letter-spacing: 1px;
+}
+
+.sidebar nav a,
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 9px;
+    color: #657b94;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.menu-link span {
+    width: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active,
+.menu-link:hover,
+.menu-link.active {
+    background: #eaf3fd;
+    color: #4776a8;
+}
+
+.sidebar nav a.logout-link,
+.logout-link {
+    color: #d46c79;
+}
+
+.sidebar nav a.logout-link:hover,
+.logout-link:hover {
+    background: #fdebed;
+    color: #c85d6a;
+}
+
+/* Footer Sidebar */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 20px 12px 0;
+    color: #a0adbb;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   5. TOPBAR & PROFILE
+======================================== */
+
+.auth-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.auth-topbar h2 {
+    margin-bottom: 7px;
+    color: #314c6b;
+}
+
+.auth-topbar p {
+    font-size: 13px;
+    color: #91a0b2;
+}
+
+.auth-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #dceafa;
+    color: #4776a8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.auth-profile h4 {
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.auth-profile p {
+    font-size: 11px;
+}
+
+
+/* ========================================
+   6. WELCOME SECTION
+======================================== */
+
+.welcome-section {
+    background: linear-gradient(
+        120deg,
+        #dceafa,
+        #edf5ff
+    );
+    border-radius: 15px;
+    padding: 25px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+    color: #365f8d;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #6f89a6;
+    font-size: 13px;
+}
+
+.welcome-icon {
+    font-size: 48px;
+    color: #83a9d5;
+}
+
+
+/* ========================================
+   7. STATISTIK DASHBOARD
+======================================== */
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h3 {
+    color: #354e6c;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    color: #91a0b2;
+    font-size: 12px;
+}
+
+.statistic-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 32px;
+}
+
+.statistic-card {
+    background: white;
+    border: 1px solid #e9eff6;
+    border-radius: 13px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.statistic-icon {
+    width: 45px;
+    height: 45px;
+    background: #eaf3fd;
+    color: #5685b8;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.statistic-card p {
+    color: #899bad;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.statistic-card h2 {
+    color: #365b83;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.statistic-card small {
+    color: #9baaba;
+    font-size: 10px;
+}
+
+
+/* ========================================
+   8. TABEL DATA & AKTIVITAS
+======================================== */
+
+.activity-section {
+    background: white;
+    border: 1px solid #e9eff6;
+    border-radius: 13px;
+    padding: 22px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.activity-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.activity-table th {
+    background: #f4f8fd;
+    color: #6e849d;
+    font-size: 12px;
+    padding: 14px;
+}
+
+.activity-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #edf1f6;
+    color: #63778e;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   9. STATUS BADGE
+======================================== */
+
+.status-badge,
+.user-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-badge.berhasil,
+.user-status.aktif {
+    background: #e5f6ed;
+    color: #41966b;
+}
+
+.status-badge.menunggu {
+    background: #fff3dc;
+    color: #bd8a36;
+}
+
+.user-status.nonaktif {
+    background: #fdebed;
+    color: #c85d6a;
+}
+
+
+/* ========================================
+   10. TOOLBAR DATA
+   User, Admin, Tutor
+======================================== */
+
+.user-toolbar,
+.auth-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.user-toolbar input,
+.auth-toolbar input,
+.search-box input {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px 15px;
+    border: 1px solid #dce7f3;
+    border-radius: 9px;
+    outline: none;
+    background: #f9fbfe;
+    font-size: 13px;
+}
+
+.search-box input {
+    width: 300px;
+    max-width: 100%;
+}
+
+.user-toolbar input:focus,
+.auth-toolbar input:focus,
+.search-box input:focus {
+    border-color: #8db5df;
+    box-shadow: 0 0 0 3px rgba(118, 169, 250, 0.15);
+}
+
+
+/* ========================================
+   11. TOMBOL AKSI
+======================================== */
+
+/* Tombol Tambah */
+
+.btn-primary,
+.btn-add {
+    display: inline-block;
+    padding: 12px 16px;
+    background: #5c88b8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.btn-primary:hover,
+.btn-add:hover {
+    background: #4776a8;
+}
+
+/* Tombol Edit dan Hapus */
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-edit,
+.btn-delete {
+    display: inline-block;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-edit {
+    background: #eaf3fd;
+    color: #4776a8;
+}
+
+.btn-delete {
+    background: #fdebed;
+    color: #c85d6a;
+}
+
+.btn-edit:hover {
+    background: #d8e9fb;
+}
+
+.btn-delete:hover {
+    background: #fbd9de;
+}
+
+
+/* ========================================
+   12. FOOTER DASHBOARD
+======================================== */
+
+.auth-footer {
+    text-align: center;
+    padding: 25px 0 5px;
+    color: #9aa9b8;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   13. HALAMAN GUEST
+======================================== */
+
+.guest-body {
+    color: #314c6b;
+    background: white;
+}
+
+
+/* ========================================
+   14. NAVBAR GUEST
+======================================== */
+
+.guest-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.guest-logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #4776a8;
+}
+
+.guest-logo span,
+.guest-footer-brand h2 span {
+    color: #91b9df;
+}
+
+.guest-nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.guest-nav-menu a {
+    text-decoration: none;
+    color: #647b95;
+    font-size: 13px;
+}
+
+.guest-nav-menu a:hover {
+    color: #4776a8;
+}
+
+
+/* ========================================
+   15. TOMBOL GUEST
+======================================== */
+
+.guest-login-btn,
+.guest-primary-btn,
+.guest-secondary-btn {
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.guest-login-btn,
+.guest-primary-btn {
+    background: #4776a8;
+    color: white;
+}
+
+.guest-login-btn {
+    padding: 11px 22px;
+}
+
+.guest-primary-btn,
+.guest-secondary-btn {
+    padding: 14px 22px;
+}
+
+.guest-login-btn:hover,
+.guest-primary-btn:hover {
+    background: #365f8d;
+}
+
+.guest-secondary-btn {
+    background: white;
+    color: #4776a8;
+    border: 1px solid #d5e5f6;
+}
+
+.guest-secondary-btn:hover {
+    background: #eaf3fd;
+}
+
+
+/* ========================================
+   16. HERO SECTION
+======================================== */
+
+.guest-hero {
+    padding: 75px 8%;
+    background: #f3f8ff;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.guest-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #7097bf;
+    font-weight: bold;
+}
+
+.guest-hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #365f8d;
+    margin: 20px 0;
+}
+
+.guest-hero-content h1 span {
+    color: #8aafd6;
+}
+
+.guest-hero-content p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #71869e;
+    max-width: 500px;
+}
+
+.guest-hero-button {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+
+/* ========================================
+   17. HERO VISUAL
+======================================== */
+
+.guest-hero-visual {
+    display: flex;
+    justify-content: center;
+}
+
+.guest-visual-box {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(71, 118, 168, 0.12);
+}
+
+.guest-visual-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #8ba6c1;
+}
+
+.guest-visual-content {
+    background: #eaf3fd;
+    border-radius: 15px;
+    margin: 25px 0;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.guest-circle {
+    width: 85px;
+    height: 85px;
+    margin: auto;
+    background: #91b9df;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.guest-visual-content h2 {
+    color: #4776a8;
+    margin-top: 20px;
+}
+
+.guest-visual-content p {
+    font-size: 12px;
+    color: #8098b2;
+}
+
+.guest-visual-bottom {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    text-align: center;
+}
+
+.guest-visual-bottom div {
+    background: #f6f9fd;
+    padding: 12px 5px;
+    border-radius: 10px;
+}
+
+.guest-visual-bottom strong {
+    display: block;
+    font-size: 11px;
+    color: #4776a8;
+}
+
+.guest-visual-bottom small {
+    display: block;
+    font-size: 9px;
+    color: #9aabba;
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   18. SECTION TITLE
+======================================== */
+
+.guest-section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.guest-section-title span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #85a8cc;
+    font-weight: bold;
+}
+
+.guest-section-title h2 {
+    color: #365f8d;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.guest-section-title p {
+    color: #8295aa;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   19. ABOUT SECTION
+======================================== */
+
+.guest-about {
+    padding: 80px 10%;
+}
+
+.guest-about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.guest-about-content p {
+    color: #71869e;
+    font-size: 14px;
+    line-height: 2;
+    text-align: center;
+}
+
+
+/* ========================================
+   20. COURSE SECTION
+======================================== */
+
+.guest-course {
+    padding: 80px 8%;
+    background: #f8fbff;
+}
+
+.guest-course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.guest-course-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #e5edf7;
+    transition: 0.3s;
+}
+
+.guest-course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(71, 118, 168, 0.10);
+}
+
+.guest-course-number {
+    width: 55px;
+    height: 55px;
+    background: #eaf3fd;
+    color: #4776a8;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.guest-course-card h3 {
+    margin-top: 25px;
+    color: #365f8d;
+}
+
+.guest-course-card p {
+    color: #8295aa;
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.guest-course-link {
+    text-decoration: none;
+    color: #4776a8;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.guest-course-link:hover {
+    color: #365f8d;
+}
+
+
+/* ========================================
+   21. BENEFIT SECTION
+======================================== */
+
+.guest-benefit {
+    padding: 80px 8%;
+}
+
+.guest-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.guest-benefit-card {
+    background: #f3f8ff;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.guest-benefit-number {
+    color: #8aafd6;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.guest-benefit-card h3 {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4776a8;
+}
+
+
+/* ========================================
+   22. CALL TO ACTION
+======================================== */
+
+.guest-cta {
+    padding: 65px 8%;
+    text-align: center;
+    background: #dceafa;
+}
+
+.guest-cta h2 {
+    color: #365f8d;
+    font-size: 30px;
+}
+
+.guest-cta p {
+    color: #71869e;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   23. FOOTER GUEST
+======================================== */
+
+.guest-footer {
+    background: white;
+    padding: 45px 8% 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+}
+
+.guest-footer-brand h2 {
+    color: #4776a8;
+}
+
+.guest-footer-brand p {
+    color: #8295aa;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.guest-footer-info h3 {
+    color: #365f8d;
+    font-size: 14px;
+}
+
+.guest-footer-info a {
+    display: block;
+    text-decoration: none;
+    color: #8295aa;
+    font-size: 12px;
+    margin: 12px 0;
+}
+
+.guest-footer-info a:hover {
+    color: #4776a8;
+}
+
+.guest-footer-bottom {
+    grid-column: 1 / -1;
+    border-top: 1px solid #e9eff6;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.guest-footer-bottom p {
+    color: #9aabba;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   24. RESPONSIVE DESIGN
+======================================== */
+
+/* Desktop Kecil */
+
+@media (max-width: 1100px) {
+
+    .statistic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Tablet Besar */
+
+@media (max-width: 900px) {
+
+    .guest-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .guest-course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guest-benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .guest-hero-content h1 {
+        font-size: 38px;
+    }
+
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    /* Login */
+
+    .login-container {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .login-info,
+    .login-form {
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+    .login-info h1 {
+        margin-bottom: 25px;
+    }
+
+    /* Toolbar */
+
+    .user-toolbar,
+    .auth-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .user-toolbar input,
+    .auth-toolbar input,
+    .search-box input {
+        width: 100%;
+        max-width: none;
+    }
+
+    .btn-primary,
+    .btn-add {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+/* Mobile Dashboard */
+
+@media (max-width: 700px) {
+
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        flex: 0 0 auto;
+        width: 100%;
+        padding: 15px;
+        border-right: none;
+        border-bottom: 1px solid #e5edf6;
+    }
+
+    .sidebar-menu,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .auth-main {
+        padding: 20px 15px;
+    }
+
+    .auth-topbar {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .auth-profile {
+        gap: 7px;
+    }
+
+    .auth-profile h4 {
+        font-size: 11px;
+    }
+
+    .statistic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section {
+        padding: 20px;
+    }
+
+}
+
+/* Mobile Guest */
+
+@media (max-width: 600px) {
+
+    .guest-navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .guest-nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .guest-nav-menu a {
+        font-size: 11px;
+    }
+
+    .guest-hero {
+        padding: 50px 6%;
+    }
+
+    .guest-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .guest-hero-content p {
+        font-size: 13px;
+    }
+
+    .guest-about,
+    .guest-course,
+    .guest-benefit {
+        padding: 55px 6%;
+    }
+
+    .guest-section-title h2 {
+        font-size: 25px;
+    }
+
+    .guest-benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guest-footer {
+        grid-template-columns: 1fr 1fr;
+        padding: 35px 6% 20px;
+    }
+
+    .guest-footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .guest-visual-box {
+        padding: 18px;
+    }
+
+}
+
+/* =================================
+   DETAIL KURSUS VANARAEDU
+================================= */
+
+.guest-detail-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 7%;
+    background: #f3f7fd;
+    min-height: 430px;
+}
+
+.guest-detail-content h1 {
+    color: #294765;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.guest-detail-content p {
+    color: #718096;
+    line-height: 1.8;
+    margin-bottom: 28px;
+    max-width: 600px;
+}
+
+.guest-detail-visual {
+    background: #dceafa;
+    border-radius: 22px;
+    padding: 55px 25px;
+    text-align: center;
+}
+
+.guest-detail-number {
+    width: 95px;
+    height: 95px;
+    margin: 0 auto 20px;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: #4b80b5;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.guest-detail-visual h2 {
+    color: #315a80;
+    margin-bottom: 8px;
+}
+
+.guest-detail-visual p {
+    color: #718096;
+}
+
+.guest-detail-section {
+    padding: 70px 7%;
+}
+
+.guest-detail-light {
+    background: #f5f8fd;
+}
+
+.guest-detail-description {
+    max-width: 850px;
+    margin: 30px auto 0;
+    text-align: center;
+}
+
+.guest-detail-description p {
+    color: #66788b;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.guest-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.guest-detail-card {
+    background: #ffffff;
+    border: 1px solid #e5edf5;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(40, 70, 110, 0.04);
+}
+
+.guest-detail-card-number {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #e6f0fb;
+    color: #477caf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.guest-detail-card h3 {
+    color: #385875;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.guest-detail-back {
+    margin-top: 25px;
+}
+
+.guest-detail-back a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.guest-detail-not-found {
+    min-height: 450px;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.guest-detail-not-found h1 {
+    color: #294765;
+    margin-bottom: 15px;
+}
+
+.guest-detail-not-found p {
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 800px) {
+    .guest-detail-hero {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+        gap: 30px;
+    }
+
+    .guest-detail-content h1 {
+        font-size: 32px;
+    }
+
+    .guest-detail-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .guest-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guest-detail-section {
+        padding: 50px 6%;
+    }
+}
+
+
+/* RINGKASAN DATA ADMIN ABSENSI DAN PEMBAYARAN */
+
+.admin-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.admin-summary-card {
+    background: #ffffff;
+    padding: 22px;
+    border: 1px solid #e8edf3;
+    border-radius: 14px;
+}
+
+.admin-summary-card p,
+.admin-total-payment p {
+    color: #8492a2;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.admin-summary-card h3 {
+    color: #385b7b;
+    font-size: 25px;
+    margin: 0;
+}
+
+.admin-total-payment {
+    background: #e5effb;
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 25px;
+}
+
+.admin-total-payment h2 {
+    color: #315d85;
+    font-size: 25px;
+    margin: 0;
+}
+
+/* Status menunggu */
+.user-status.menunggu {
+    background: #fff3d9;
+    color: #b78324;
+}
+
+/* Responsif */
+@media (max-width: 1000px) {
+    .admin-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .admin-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
